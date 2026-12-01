@@ -15,7 +15,7 @@ namespace weeksdays
     {
         static void Main()
         {
-
+            DaysOfWeek daysOfWeek = DaysOfWeek.
         }
     }
 }
