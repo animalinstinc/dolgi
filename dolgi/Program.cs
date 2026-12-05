@@ -11,7 +11,7 @@ namespace Lab5
             }
             return n * Factorial(n - 1);
         }
-        public static void Run()
+        public static void Main()
         {
             Console.Write("Введите число: ");
             int n = Convert.ToInt32(Console.ReadLine());
