@@ -23,7 +23,7 @@ namespace Lab5
                 return false;
             }
         }
-        public static void Run()
+        public static void Main()
         {
             Console.Write("Введите число: ");
             int n = Convert.ToInt32(Console.ReadLine());
